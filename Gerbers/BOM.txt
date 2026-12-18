@@ -1,0 +1,12 @@
+Partlist
+
+Exported from PCB.brd at 12/16/2026 6:23 PM
+
+EAGLE Version 9.6.2 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Assembly variant: 
+
+Part     Value          Package                 Library        Position (mm)         Orientation
+
+EXT_OUT  D09S13A4GX00LF AMPHENOL_D09S13A4GX00LF D09S13A4GX00LF (26.67 29.21)         R180
+EXT_IN   D09S13A4GX00LF AMPHENOL_D09S13A4GX00LF D09S13A4GX00LF (3.81 16.51)          R270
